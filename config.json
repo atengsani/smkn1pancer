@@ -1,0 +1,31 @@
+{
+  "schoolName": "SMKN 1 Pancer",
+  "fullName": "SMKN 1 Pante Ceureumen",
+  "domainLabel": "smkn1pancer.my.id",
+  "logoEmoji": "🎓",
+  "logoUrl": "",
+  "banner": {
+    "enabled": true,
+    "badge": "Pengumuman",
+    "text": "Pastikan akun dan token siap sebelum masuk CBT. Panduan & berita lengkap tersedia di Blogspot sekolah.",
+    "linkText": "Buka Blogspot",
+    "linkUrl": "https://smknpancer.blogspot.com"
+  },
+  "lms": {
+    "title": "LMS Sekolah",
+    "description": "Materi pelajaran, tugas, kuis, dan ruang kelas daring untuk guru dan peserta didik.",
+    "url": "https://lms.smkn1pancer.my.id",
+    "label": "lms.smkn1pancer.my.id"
+  },
+  "cbt": {
+    "title": "CBT Ujian",
+    "description": "Ujian berbasis komputer yang aman dan terjadwal. Siapkan akun dan token ujian Anda.",
+    "url": "https://cbt.smkn1pancer.my.id",
+    "label": "cbt.smkn1pancer.my.id"
+  },
+  "blogspot": {
+    "baseUrl": "https://smknpancer.blogspot.com",
+    "maxPosts": 6,
+    "cacheMinutes": 30
+  }
+}
